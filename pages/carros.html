@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros Disponíveis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="bg-dark text-white py-3">
+        <div class="container">
+            <h1 class="text-center mb-0">Carros Disponíveis</h1>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="../index.html"><i class="fas fa-home"></i> Início</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="carros.html"><i class="fas fa-car"></i> Carros Disponíveis</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="carrinho.html"><i class="fas fa-shopping-cart"></i> Carrinho <span id="cartCount" class="badge bg-danger">0</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="sobre.html"><i class="fas fa-info-circle"></i> Sobre Nós</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contato.html"><i class="fas fa-envelope"></i> Contato</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main class="container my-5">
+        <section id="carros">
+            <h2 class="text-center mb-4">Nossa Frota Completa</h2>
+            <div class="mb-4">
+                <input type="text" id="searchInput" class="form-control" placeholder="Buscar por modelo, tipo ou preço (ex: esportivo, SUV, R$ 50.000)">
+            </div>
+            <div id="carrosContainer" class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro1.jpg" class="card-img-top" alt="Carro 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo A - Esportivo</h5>
+                            <p class="card-text">Potente motor V8, 0-100km/h em 4s. Perfeito para entusiastas.</p>
+                            <p class="text-success fw-bold">Preço: R$ 50.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro2.jpg" class="card-img-top" alt="Carro 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo B - Familiar</h5>
+                            <p class="card-text">Espaço para 7 passageiros, economia de combustível excepcional.</p>
+                            <p class="text-success fw-bold">Preço: R$ 70.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro3.jpg" class="card-img-top" alt="Carro 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo C - Luxo</h5>
+                            <p class="card-text">Interior em couro, sistema de som premium, condução suave.</p>
+                            <p class="text-success fw-bold">Preço: R$ 120.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro4.jpg" class="card-img-top" alt="Carro 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo D - SUV</h5>
+                            <p class="card-text">Tração 4x4, ideal para estradas e aventuras off-road.</p>
+                            <p class="text-success fw-bold">Preço: R$ 90.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro5.jpg" class="card-img-top" alt="Carro 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo E - Elétrico</h5>
+                            <p class="card-text">100% elétrico, autonomia de 400km, ecologicamente correto.</p>
+                            <p class="text-success fw-bold">Preço: R$ 150.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro6.jpg" class="card-img-top" alt="Carro 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo F - Compacto</h5>
+                            <p class="card-text">Fácil de estacionar, baixo consumo, perfeito para cidade.</p>
+                            <p class="text-success fw-bold">Preço: R$ 40.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro7.jpg" class="card-img-top" alt="Carro 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo G - Sedan</h5>
+                            <p class="card-text">Conforto executivo, motor eficiente, ideal para viagens longas.</p>
+                            <p class="text-success fw-bold">Preço: R$ 85.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro8.jpg" class="card-img-top" alt="Carro 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo H - Coupe</h5>
+                            <p class="card-text">Design esportivo, motor turbo, para quem ama velocidade.</p>
+                            <p class="text-success fw-bold">Preço: R$ 110.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro9.jpg" class="card-img-top" alt="Carro 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo I - Hatchback</h5>
+                            <p class="card-text">Versátil, porta-malas espaçoso, economia no dia a dia.</p>
+                            <p class="text-success fw-bold">Preço: R$ 55.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro10.jpg" class="card-img-top" alt="Carro 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo J - Pickup</h5>
+                            <p class="card-text">Carga útil alta, tração 4x4, perfeito para trabalho.</p>
+                            <p class="text-success fw-bold">Preço: R$ 95.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro11.jpg" class="card-img-top" alt="Carro 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo K - Conversível</h5>
+                            <p class="card-text">Teto retrátil, estilo clássico, para dias ensolarados.</p>
+                            <p class="text-success fw-bold">Preço: R$ 130.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro12.jpg" class="card-img-top" alt="Carro 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo L - Minivan</h5>
+                            <p class="card-text">Espaço para família grande, conforto e praticidade.</p>
+                            <p class="text-success fw-bold">Preço: R$ 75.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro13.jpg" class="card-img-top" alt="Carro 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo M - SUV Compacto</h5>
+                            <p class="card-text">Manejo ágil, economia, ideal para trânsito urbano.</p>
+                            <p class="text-success fw-bold">Preço: R$ 65.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro14.jpg" class="card-img-top" alt="Carro 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo N - Esportivo Híbrido</h5>
+                            <p class="card-text">Performance alta com eficiência energética.</p>
+                            <p class="text-success fw-bold">Preço: R$ 140.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro15.jpg" class="card-img-top" alt="Carro 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo O - Sedan Luxo</h5>
+                            <p class="card-text">Elegância máxima, tecnologia de ponta.</p>
+                            <p class="text-success fw-bold">Preço: R$ 160.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro16.jpg" class="card-img-top" alt="Carro 16">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo P - Crossover</h5>
+                            <p class="card-text">Mistura de SUV e hatch, versatilidade total.</p>
+                            <p class="text-success fw-bold">Preço: R$ 80.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro17.jpg" class="card-img-top" alt="Carro 17">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo Q - Elétrico Compacto</h5>
+                            <p class="card-text">Autonomia de 300km, zero emissões.</p>
+                            <p class="text-success fw-bold">Preço: R$ 100.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro18.jpg" class="card-img-top" alt="Carro 18">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo R - SUV de Luxo</h5>
+                            <p class="card-text">Conforto premium, espaço interno generoso.</p>
+                            <p class="text-success fw-bold">Preço: R$ 180.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro19.jpg" class="card-img-top" alt="Carro 19">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo S - Coupe Esportivo</h5>
+                            <p class="card-text">Aceleração impressionante, design agressivo.</p>
+                            <p class="text-success fw-bold">Preço: R$ 125.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro20.jpg" class="card-img-top" alt="Carro 20">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo T - Hatchback Elétrico</h5>
+                            <p class="card-text">Econômico e sustentável para uso diário.</p>
+                            <p class="text-success fw-bold">Preço: R$ 70.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro21.jpg" class="card-img-top" alt="Carro 21">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo U - Sedan Executivo</h5>
+                            <p class="card-text">Perfeito para negócios, conforto e status.</p>
+                            <p class="text-success fw-bold">Preço: R$ 135.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro22.jpg" class="card-img-top" alt="Carro 22">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo V - SUV Familiar</h5>
+                            <p class="card-text">Espaço para toda família, segurança avançada.</p>
+                            <p class="text-success fw-bold">Preço: R$ 105.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro23.jpg" class="card-img-top" alt="Carro 23">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo W - Coupe Luxo</h5>
+                            <p class="card-text">Estilo sofisticado, performance excepcional.</p>
+                            <p class="text-success fw-bold">Preço: R$ 155.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro24.jpg" class="card-img-top" alt="Carro 24">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo X - Compacto Híbrido</h5>
+                            <p class="card-text">Baixo consumo, tecnologia híbrida avançada.</p>
+                            <p class="text-success fw-bold">Preço: R$ 60.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro25.jpg" class="card-img-top" alt="Carro 25">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo Y - Pickup Luxo</h5>
+                            <p class="card-text">Conforto de SUV com capacidade de carga.</p>
+                            <p class="text-success fw-bold">Preço: R$ 145.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro26.jpg" class="card-img-top" alt="Carro 26">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo Z - Conversível Esportivo</h5>
+                            <p class="card-text">Liberdade ao ar livre com potência máxima.</p>
+                            <p class="text-success fw-bold">Preço: R$ 170.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro27.jpg" class="card-img-top" alt="Carro 27">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo AA - Minivan Luxo</h5>
+                            <p class="card-text">Viagens confortáveis para toda família.</p>
+                            <p class="text-success fw-bold">Preço: R$ 115.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro28.jpg" class="card-img-top" alt="Carro 28">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo BB - SUV Elétrico</h5>
+                            <p class="card-text">Sustentabilidade e espaço para aventuras.</p>
+                            <p class="text-success fw-bold">Preço: R$ 190.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro29.jpg" class="card-img-top" alt="Carro 29">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo CC - Hatchback Luxo</h5>
+                            <p class="card-text">Design premium em tamanho compacto.</p>
+                            <p class="text-success fw-bold">Preço: R$ 85.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro30.jpg" class="card-img-top" alt="Carro 30">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo DD - Sedan Híbrido</h5>
+                            <p class="card-text">Eficiência energética com elegância.</p>
+                            <p class="text-success fw-bold">Preço: R$ 95.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro31.jpg" class="card-img-top" alt="Carro 31">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo EE - Coupe Compacto</h5>
+                            <p class="card-text">Estilo esportivo em tamanho reduzido.</p>
+                            <p class="text-success fw-bold">Preço: R$ 75.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro32.jpg" class="card-img-top" alt="Carro 32">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo FF - SUV Híbrido</h5>
+                            <p class="card-text">Combinação de potência e economia.</p>
+                            <p class="text-success fw-bold">Preço: R$ 125.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro33.jpg" class="card-img-top" alt="Carro 33">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo GG - Conversível Luxo</h5>
+                            <p class="card-text">Luxo ao ar livre, sofisticação máxima.</p>
+                            <p class="text-success fw-bold">Preço: R$ 200.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro34.jpg" class="card-img-top" alt="Carro 34">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo HH - Pickup Elétrica</h5>
+                            <p class="card-text">Carga sustentável, zero emissões.</p>
+                            <p class="text-success fw-bold">Preço: R$ 165.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../images/carro35.jpg" class="card-img-top" alt="Carro 35">
+                        <div class="card-body">
+                            <h5 class="card-title">Modelo II - Crossover Elétrico</h5>
+                            <p class="card-text">Versatilidade elétrica para o futuro.</p>
+                            <p class="text-success fw-bold">Preço: R$ 110.000</p>
+                            <button class="btn btn-primary w-100">Comprar Agora</button>
+                        </div>
+                    </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p>&copy; 2026 Vendas de Carros Premium. Todos os direitos reservados.</p>
+            <p>Siga-nos: <a href="#" class="text-white"><i class="fab fa-facebook"></i></a> <a href="#" class="text-white"><i class="fab fa-instagram"></i></a></p>
+        </div>
+    </footer>
+    <script src="../js/app.js"></script>
+    <script>
+        // Dados dos carros
+        const carros = [
+            { id: 1, titulo: 'Modelo A - Esportivo', descricao: 'Potente motor V8, 0-100km/h em 4s. Perfeito para entusiastas.', preco: 50000, imagem: '../images/carro1.jpg' },
+            { id: 2, titulo: 'Modelo B - Familiar', descricao: 'Espaço para 7 passageiros, economia de combustível excepcional.', preco: 70000, imagem: '../images/carro2.jpg' },
+            { id: 3, titulo: 'Modelo C - Luxo', descricao: 'Interior em couro, sistema de som premium, condução suave.', preco: 120000, imagem: '../images/carro3.jpg' },
+            { id: 4, titulo: 'Modelo D - SUV', descricao: 'Tração 4x4, ideal para estradas e aventuras off-road.', preco: 90000, imagem: '../images/carro4.jpg' },
+            { id: 5, titulo: 'Modelo E - Elétrico', descricao: '100% elétrico, autonomia de 400km, ecologicamente correto.', preco: 150000, imagem: '../images/carro5.jpg' },
+            { id: 6, titulo: 'Modelo F - Compacto', descricao: 'Fácil de estacionar, baixo consumo, perfeito para cidade.', preco: 40000, imagem: '../images/carro6.jpg' },
+            { id: 7, titulo: 'Modelo G - Sedan', descricao: 'Conforto executivo, motor eficiente, ideal para viagens longas.', preco: 85000, imagem: '../images/carro7.jpg' },
+            { id: 8, titulo: 'Modelo H - Coupe', descricao: 'Design esportivo, motor turbo, para quem ama velocidade.', preco: 110000, imagem: '../images/carro8.jpg' },
+            { id: 9, titulo: 'Modelo I - Hatchback', descricao: 'Versátil, porta-malas espaçoso, economia no dia a dia.', preco: 55000, imagem: '../images/carro9.jpg' },
+            { id: 10, titulo: 'Modelo J - Pickup', descricao: 'Carga útil alta, tração 4x4, perfeito para trabalho.', preco: 95000, imagem: '../images/carro10.jpg' },
+            { id: 11, titulo: 'Modelo K - Conversível', descricao: 'Teto retrátil, estilo clássico, para dias ensolarados.', preco: 130000, imagem: '../images/carro11.jpg' },
+            { id: 12, titulo: 'Modelo L - Minivan', descricao: 'Espaço para família grande, conforto e praticidade.', preco: 75000, imagem: '../images/carro12.jpg' },
+            { id: 13, titulo: 'Modelo M - SUV Compacto', descricao: 'Manejo ágil, economia, ideal para trânsito urbano.', preco: 65000, imagem: '../images/carro13.jpg' },
+            { id: 14, titulo: 'Modelo N - Esportivo Híbrido', descricao: 'Performance alta com eficiência energética.', preco: 140000, imagem: '../images/carro14.jpg' },
+            { id: 15, titulo: 'Modelo O - Sedan Luxo', descricao: 'Elegância máxima, tecnologia de ponta.', preco: 160000, imagem: '../images/carro15.jpg' },
+            { id: 16, titulo: 'Modelo P - Crossover', descricao: 'Mistura de SUV e hatch, versatilidade total.', preco: 80000, imagem: '../images/carro16.jpg' },
+            { id: 17, titulo: 'Modelo Q - Elétrico Compacto', descricao: 'Autonomia de 300km, zero emissões.', preco: 100000, imagem: '../images/carro17.jpg' },
+            { id: 18, titulo: 'Modelo R - SUV de Luxo', descricao: 'Conforto premium, espaço interno generoso.', preco: 180000, imagem: '../images/carro18.jpg' },
+            { id: 19, titulo: 'Modelo S - Coupe Esportivo', descricao: 'Aceleração impressionante, design agressivo.', preco: 125000, imagem: '../images/carro19.jpg' },
+            { id: 20, titulo: 'Modelo T - Hatchback Elétrico', descricao: 'Econômico e sustentável para uso diário.', preco: 70000, imagem: '../images/carro20.jpg' },
+            { id: 21, titulo: 'Modelo U - Sedan Executivo', descricao: 'Perfeito para negócios, conforto e status.', preco: 135000, imagem: '../images/carro21.jpg' },
+            { id: 22, titulo: 'Modelo V - SUV Familiar', descricao: 'Espaço para toda família, segurança avançada.', preco: 105000, imagem: '../images/carro22.jpg' },
+            { id: 23, titulo: 'Modelo W - Coupe Luxo', descricao: 'Estilo sofisticado, performance excepcional.', preco: 155000, imagem: '../images/carro23.jpg' },
+            { id: 24, titulo: 'Modelo X - Compacto Híbrido', descricao: 'Baixo consumo, tecnologia híbrida avançada.', preco: 60000, imagem: '../images/carro24.jpg' },
+            { id: 25, titulo: 'Modelo Y - Pickup Luxo', descricao: 'Conforto de SUV com capacidade de carga.', preco: 145000, imagem: '../images/carro25.jpg' },
+            { id: 26, titulo: 'Modelo Z - Conversível Esportivo', descricao: 'Liberdade ao ar livre com potência máxima.', preco: 170000, imagem: '../images/carro26.jpg' },
+            { id: 27, titulo: 'Modelo AA - Minivan Luxo', descricao: 'Viagens confortáveis para toda família.', preco: 115000, imagem: '../images/carro27.jpg' },
+            { id: 28, titulo: 'Modelo BB - SUV Elétrico', descricao: 'Sustentabilidade e espaço para aventuras.', preco: 190000, imagem: '../images/carro28.jpg' },
+            { id: 29, titulo: 'Modelo CC - Hatchback Luxo', descricao: 'Design premium em tamanho compacto.', preco: 85000, imagem: '../images/carro29.jpg' },
+            { id: 30, titulo: 'Modelo DD - Sedan Híbrido', descricao: 'Eficiência energética com elegância.', preco: 95000, imagem: '../images/carro30.jpg' },
+            { id: 31, titulo: 'Modelo EE - Coupe Compacto', descricao: 'Estilo esportivo em tamanho reduzido.', preco: 75000, imagem: '../images/carro31.jpg' },
+            { id: 32, titulo: 'Modelo FF - SUV Híbrido', descricao: 'Combinação de potência e economia.', preco: 125000, imagem: '../images/carro32.jpg' },
+            { id: 33, titulo: 'Modelo GG - Conversível Luxo', descricao: 'Luxo ao ar livre, sofisticação máxima.', preco: 200000, imagem: '../images/carro33.jpg' },
+            { id: 34, titulo: 'Modelo HH - Pickup Elétrica', descricao: 'Carga sustentável, zero emissões.', preco: 165000, imagem: '../images/carro34.jpg' },
+            { id: 35, titulo: 'Modelo II - Crossover Elétrico', descricao: 'Versatilidade elétrica para o futuro.', preco: 110000, imagem: '../images/carro35.jpg' }
+        ];
+
+        // Função para renderizar carros
+        function renderCarros(carrosFiltrados) {
+            const container = document.getElementById('carrosContainer');
+            container.innerHTML = '';
+            carrosFiltrados.forEach(carro => {
+                const col = document.createElement('div');
+                col.className = 'col-md-4 mb-4';
+                col.innerHTML = `
+                    <div class="card h-100 shadow-sm">
+                        <img src="${carro.imagem}" class="card-img-top" alt="${carro.titulo}">
+                        <div class="card-body">
+                            <h5 class="card-title">${carro.titulo}</h5>
+                            <p class="card-text">${carro.descricao}</p>
+                            <p class="text-success fw-bold">Preço: R$ ${carro.preco.toLocaleString('pt-BR')}</p>
+                            <button class="btn btn-primary w-100" onclick="adicionarAoCarrinho(${carro.id})">Comprar Agora</button>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(col);
+            });
+        }
+
+        // Filtro de busca
+        document.getElementById('searchInput').addEventListener('input', function() {
+            const query = this.value.toLowerCase();
+            const filtrados = carros.filter(carro =>
+                carro.titulo.toLowerCase().includes(query) ||
+                carro.descricao.toLowerCase().includes(query) ||
+                carro.preco.toString().includes(query)
+            );
+            renderCarros(filtrados);
+        });
+
+        // Inicializar
+        renderCarros(carros);
+    </script>
